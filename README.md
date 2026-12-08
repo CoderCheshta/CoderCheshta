@@ -12,7 +12,7 @@ Over the past few years, I've explored different areas of development, from buil
 - **Development:** Flutter, React Native, Node.js, FastAPI
 - **Databases:** MySQL, Firebase
 - **Tools:** Git, GitHub, Linux
-- **Currently learning:** Data Structures & Algorithms, System Design, Operating Systems and Computer Networks
+- **Currently learning:** Data Structures & Algorithms, System Design, Machine Learning
 
 ### 💻 What I'm Working On
 
